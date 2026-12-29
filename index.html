@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR" data-l="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIMV - treinador de mira</title>
+<meta name="description" content="Treinador de mira gratuito para Windows, para quem joga Valorant.">
+<style>
+:root{--bg:#05070d;--card:#0c1224;--line:#1c2747;--blue:#3a63c8;--soft:#6f8fe0;--text:#f4f5f7;--mut:#9aa5bd}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+html[data-l=pt] [lang=en],html[data-l=en] span[lang=pt-BR]{display:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header.wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px}
+.mini{width:76px;height:22px}
+#lang{background:none;border:1px solid var(--line);color:var(--mut);padding:6px 14px;cursor:pointer;font:600 13px inherit}
+.hero{text-align:center;padding:96px 0 84px;background:radial-gradient(ellipse 60% 55% at 50% 45%,#142247,transparent 70%)}
+.logo{width:min(420px,78vw);height:auto}
+h1{font-size:clamp(20px,3.4vw,28px);font-weight:600;margin:38px 0 8px}
+.hero p{color:var(--mut)}
+.btn{display:inline-block;margin-top:32px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:16px 44px;font-size:17px}
+.btn:hover{filter:brightness(1.15)}
+.small{font-size:13px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+article{background:var(--card);border:1px solid var(--line);padding:22px}
+h2{font-size:20px;margin:64px 0 18px}
+h3{font-size:16px;margin-bottom:6px;color:var(--soft)}
+article p,li{color:var(--mut);font-size:14.5px}
+ol{padding-left:20px} li{margin-bottom:6px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links a{flex:1 1 200px;text-align:center;border:1px solid var(--line);background:var(--card);color:var(--text);text-decoration:none;padding:16px;font-weight:600}
+.links a:hover{border-color:var(--soft)}
+footer.wrap{border-top:1px solid var(--line);margin-top:70px;padding:22px 20px 40px;color:var(--mut);font-size:13px}
+footer a{color:var(--soft)}
+</style>
+</head>
+<body>
+<header class="wrap"><svg xmlns="http://www.w3.org/2000/svg" class="mini" aria-hidden="true" style="overflow:visible" viewBox="0 0 96 28">
+<g fill="none" stroke="#f4f5f7" stroke-width="3.2" stroke-linejoin="miter">
+<path d="M2 26 11 6 20 26M5.5 19H16.5"/>
+<path d="M30 13V26"/>
+<path d="M40 26V6L51 19 62 6V26"/>
+<path d="M70 6 81 25 92 6"/>
+</g>
+<g fill="none" stroke="#6f8fe0" stroke-width="1.6">
+<circle cx="30" cy="6" r="3.4"/>
+<path d="M30 0V3.6M30 8.4V12M24 6H27.6M32.4 6H36"/>
+</g>
+</svg>
+<button id="lang" type="button"><span lang="pt-BR">English</span><span lang="en">Português</span></button></header>
+<main class="wrap">
+<section class="hero"><svg xmlns="http://www.w3.org/2000/svg" class="logo" role="img" aria-label="AIMV" style="overflow:visible" viewBox="0 0 96 28">
+<g fill="none" stroke="#f4f5f7" stroke-width="3.2" stroke-linejoin="miter">
+<path d="M2 26 11 6 20 26M5.5 19H16.5"/>
+<path d="M30 13V26"/>
+<path d="M40 26V6L51 19 62 6V26"/>
+<path d="M70 6 81 25 92 6"/>
+</g>
+<g fill="none" stroke="#6f8fe0" stroke-width="1.6">
+<circle cx="30" cy="6" r="3.4"/>
+<path d="M30 0V3.6M30 8.4V12M24 6H27.6M32.4 6H36"/>
+</g>
+</svg>
+
+<h1><span lang="pt-BR">Treine sua mira antes de entrar na partida.</span><span lang="en">Warm up your aim before the match.</span></h1>
+<p><span lang="pt-BR">Treinador de mira gratuito para quem joga Valorant.</span><span lang="en">A free aim trainer for Valorant players.</span></p>
+<a class="btn" href="https://github.com/remorsio/aimv-downloads/releases/latest/download/AIMV-Setup.exe"><span lang="pt-BR">Baixar para Windows</span><span lang="en">Download for Windows</span></a>
+<p class="small"><span lang="pt-BR">Na primeira vez, o AIMV baixa cerca de 17 GB de mapas e skins.</span><span lang="en">On first launch, AIMV downloads about 17 GB of maps and skins.</span></p>
+</section>
+<section class="grid"><article><h3><span lang="pt-BR">Treinos de mira</span><span lang="en">Aim drills</span></h3><p><span lang="pt-BR">Exercícios de clique, rastreio e troca de alvo.</span><span lang="en">Clicking, tracking and target switching drills.</span></p></article><article><h3><span lang="pt-BR">Nos mapas</span><span lang="en">On the maps</span></h3><p><span lang="pt-BR">Treine nos mapas, com os ângulos que você joga.</span><span lang="en">Practice on the maps, on the angles you play.</span></p></article><article><h3><span lang="pt-BR">Seus alvos</span><span lang="en">Your targets</span></h3><p><span lang="pt-BR">Crie e ajuste treinos do seu jeito.</span><span lang="en">Build and tune drills your way.</span></p></article><article><h3><span lang="pt-BR">Teclas por agente</span><span lang="en">Keys per agent</span></h3><p><span lang="pt-BR">Teclas gerais ou diferentes para cada personagem.</span><span lang="en">General keys or different ones for each character.</span></p></article></section>
+<h2><span lang="pt-BR">Como instalar</span><span lang="en">How to install</span></h2>
+<ol>
+<li><span lang="pt-BR">Baixe e abra o AIMV-Setup.</span><span lang="en">Download and open AIMV-Setup.</span></li>
+<li><span lang="pt-BR">Se o Windows avisar, clique em Mais informações e em Executar assim mesmo.</span><span lang="en">If Windows warns you, click More info and then Run anyway.</span></li>
+<li><span lang="pt-BR">Abra o AIMV e espere o download terminar. As próximas atualizações aparecem no próprio jogo.</span><span lang="en">Open AIMV and let the download finish. Later updates show up inside the game.</span></li>
+</ol>
+<h2><span lang="pt-BR">Comunidade e apoio</span><span lang="en">Community and support</span></h2>
+<div class="links">
+<a href="https://discord.gg/VzMkvvJyyt">Discord</a>
+<a href="https://ko-fi.com/remorsio">Ko-fi</a>
+<a href="https://livepix.gg/remorsio"><span lang="pt-BR">Pix (LivePix)</span><span lang="en">Pix for Brazil (LivePix)</span></a>
+</div>
+</main>
+<footer class="wrap"><span lang="pt-BR">Baseado no <a href="https://github.com/unkwsr/open-aim">openVaim</a>, de unkwsr (licença MIT). Projeto de fã, sem vínculo com a Riot Games.</span><span lang="en">Based on <a href="https://github.com/unkwsr/open-aim">openVaim</a> by unkwsr (MIT license). Fan project, not affiliated with Riot Games.</span></footer>
+<script>
+const set=l=>{const d=document.documentElement;d.dataset.l=l;d.lang=l==="pt"?"pt-BR":"en"};
+set((navigator.language||"pt").startsWith("pt")?"pt":"en");
+document.getElementById("lang").onclick=()=>set(document.documentElement.dataset.l==="pt"?"en":"pt");
+</script>
+</body>
+</html>
